@@ -1,0 +1,53 @@
+h1{
+    color: rgb(24, 2, 2);
+    border: 5px dotted black;
+    font-style: italic;
+    text-align: center;
+}
+
+body{
+    background-color: rgb(134, 180, 241);
+    font-size: 15px;
+    border: 5px double rgb(8, 8, 59);
+}
+a{
+    text-decoration: none;
+    color: rgb(94, 41, 121);
+}
+
+#Emil{
+    color: black;
+    text-decoration: none;
+}
+#Adonai{
+    color:darkred
+}
+#Vincent{
+    color: rgb(53, 28, 71);
+    text-decoration: none;
+}
+#Fontsizeövre{
+    font-style: italic;
+    font-size: 20px;
+    color: rgb(16, 1, 31);
+}
+#Bättretext{
+    font-size: 20px;
+    font-style: normal;
+}
+#Artin{
+    color: crimson;
+    text-decoration: none;
+}
+#Yusuf{
+    color: lawngreen;
+    text-decoration: none;
+}
+#Ritwaan{
+    color: darkslateblue;
+    text-decoration: none;
+}
+#Mohammed{
+    color: deeppink;
+    text-decoration: none;
+}
